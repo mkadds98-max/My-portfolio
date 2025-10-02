@@ -1,0 +1,98 @@
+/* Reset defaults */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Main container grid */
+.main {
+    width: 90%;
+    max-width: 1200px;
+    margin: 20px auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+/* Section headings */
+.menu.column, .drink.column, .dessert.column {
+    grid-column: 1 / -1; /* Span full width */
+    text-align: center;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    color: white;
+}
+
+/* Color-coded sections */
+.menu.column {
+    background-color: #ff7f50; /* coral for Foods */
+}
+
+.drink.column {
+    background-color: #48d1cc; /* turquoise for Drinks */
+}
+
+.dessert.column {
+    background-color: #dda0dd; /* plum for Desserts */
+}
+
+/* Section titles */
+.menu.column h2, .drink.column h2, .dessert.column h2 {
+    font-size: 2rem;
+}
+
+.menu.column p, .drink.column p, .dessert.column p {
+    font-size: 1.2rem;
+}
+
+/* Menu item cards */
+.menu-item {
+    background-color: #fff;
+    border-radius: 10px;
+    padding: 10px;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.menu-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 12px rgba(0,0,0,0.2);
+}
+
+.menu-item img {
+    width: 200px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.menu-item h3 {
+    margin: 10px 0 5px;
+    font-size: 1.2rem;
+}
+
+.menu-item p {
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+/* Buttons */
+.menu-item button {
+    padding: 8px 15px;
+    background-color: #f36f6f;
+    border: none;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: background-color 0.2s, transform 0.2s;
+}
+
+.menu-item button:hover {
+    background-color: #e55b5b;
+    transform: scale(1.05);
+}
